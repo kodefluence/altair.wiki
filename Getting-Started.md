@@ -109,4 +109,14 @@ When you open [this](http://localhost:1304/health) pages, you should receive som
 {"message":"OK"}
 ```
 
-Then open your service path. at [http://localhost:1304/users/me](http://localhost:1304/users/me). You should see the response written by your services.
+Then open your service path. at [http://localhost:1304/users/me](http://localhost:1304/users/me). You should see the response written by your services. Also the route config will forward any method called in that routes, try call patch API in users/profiles/:id. 
+
+```
+curl -X PATCH localhost:1304/users/profiles/2
+```
+
+You should see this response
+
+```json
+{"id":"2","message":"PATCH success"}
+```
