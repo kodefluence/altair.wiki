@@ -58,7 +58,7 @@ After run the migration, you can open the routes config which use to forward the
 #     /me: {}                         - Then altair will be forwarding the request into example.com/users/me with any method
 
 name: users
-auth: oauth
+auth: none
 prefix: /users
 host: {{ env "EXAMPLE_USERS_SERVICE_HOST" }}
 path:
@@ -76,6 +76,10 @@ routes/
 
 Also there are dynamic variable in the routes config like `{{ env "XXX" }}` which mean you can call environment variables of XXX and then will be generated in the routes config.
 
+## Run the dummy services, if you don't have any real services.
+
+
+
 ## Run the API Gateway
 
 Now that you already to all the config, then the next thing you should do is run the API gateway. It will be run in your localhost with the port you specified in your env config above, just type this command:
@@ -91,6 +95,3 @@ When you open [this](http://localhost:1304/health) pages, you should receive som
 ```
 
 Then open your service path. at [http://localhost:1304/users/me](http://localhost:1304/users/me). You should see the response written by your services.
-
-
-`written when the latest release is Altair - Alpha Version 0.0.1`
