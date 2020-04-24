@@ -76,8 +76,23 @@ routes/
 
 Also there are dynamic variable in the routes config like `{{ env "XXX" }}` which mean you can call environment variables of XXX and then will be generated in the routes config.
 
-## Run the dummy services, if you don't have any real services.
+## Download and run the dummy services, if you don't have any real services.
 
+You can download this binary to run dummy server based on your OS.
+
+[dummy-windows.zip](https://github.com/codefluence-x/altair/files/4530353/dummy-windows.zip)
+
+[dummy-linux.zip](https://github.com/codefluence-x/altair/files/4530355/dummy-linux.zip)
+
+[dummy-darwin.zip](https://github.com/codefluence-x/altair/files/4530356/dummy-darwin.zip)
+
+Run the dummy services. `./dummy`.
+
+You should see something when you open:
+
+- [http://localhost:3000/users/me](http://localhost:3000/users/me)
+- [http://localhost:3000/users/profiles/1](http://localhost:3000/users/profiles/1)
+- [http://localhost:3000/users/profiles/2](http://localhost:3000/users/profiles/2)
 
 
 ## Run the API Gateway
