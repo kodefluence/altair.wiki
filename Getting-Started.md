@@ -120,3 +120,6 @@ You should see this response
 ```json
 {"id":"2","message":"PATCH success"}
 ```
+
+
+Now that you already installed altair in your local, please do make contribution for this project if you're interested to see what this API Gateway can do.
